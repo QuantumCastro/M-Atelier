@@ -1,0 +1,10 @@
+<svg width="640" height="360" viewBox="0 0 640 360" xmlns="http://www.w3.org/2000/svg" fill="none">
+  <rect width="640" height="360" rx="48" fill="#F3E5D7"/>
+  <path d="M120 240C160 160 320 140 480 200C520 220 540 260 520 280C500 300 440 310 320 300C200 290 140 280 120 240Z" fill="#C58A65"/>
+  <path d="M160 226C200 186 320 176 460 212" stroke="#9B5A35" stroke-width="6" stroke-linecap="round" stroke-dasharray="14 10"/>
+  <circle cx="260" cy="208" r="6" fill="#9B5A35"/>
+  <circle cx="300" cy="204" r="6" fill="#9B5A35"/>
+  <circle cx="340" cy="204" r="6" fill="#9B5A35"/>
+  <text x="50%" y="80%" text-anchor="middle" font-family="Inter, sans-serif" font-size="24" fill="#74452A">Oxford artesanal</text>
+</svg>
+

@@ -1,0 +1,8 @@
+<svg width="640" height="360" viewBox="0 0 640 360" xmlns="http://www.w3.org/2000/svg" fill="none">
+  <rect width="640" height="360" rx="48" fill="#F9EFE3"/>
+  <path d="M140 230C150 190 220 170 340 180C420 186 490 210 500 240C506 258 500 280 470 292C420 312 240 304 190 292C160 284 134 262 140 230Z" fill="#F2D3B5"/>
+  <path d="M210 210C240 186 300 186 360 208" stroke="#C9835A" stroke-width="5" stroke-linecap="round"/>
+  <path d="M250 220L300 190" stroke="#C9835A" stroke-width="5" stroke-linecap="round"/>
+  <text x="50%" y="78%" text-anchor="middle" font-family="Inter, sans-serif" font-size="24" fill="#B1693F">Sandalia lazo</text>
+</svg>
+

@@ -1,0 +1,7 @@
+<svg width="640" height="640" viewBox="0 0 640 640" xmlns="http://www.w3.org/2000/svg" fill="none">
+  <rect width="640" height="640" rx="48" fill="#F2E9DD"/>
+  <rect x="96" y="96" width="448" height="448" rx="64" fill="#FDFBF7" stroke="#E3D1BA" stroke-width="2" stroke-dasharray="8 12"/>
+  <path d="M180 360C260 280 320 340 380 280C440 220 500 260 500 260" stroke="#C7AC90" stroke-width="6" stroke-linecap="round"/>
+  <text x="50%" y="70%" text-anchor="middle" font-family="Inter, sans-serif" font-size="28" fill="#9A7C5A">Lino placeholder</text>
+</svg>
+

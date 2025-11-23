@@ -1,0 +1,10 @@
+<svg width="640" height="360" viewBox="0 0 640 360" xmlns="http://www.w3.org/2000/svg" fill="none">
+  <rect width="640" height="360" rx="48" fill="#EFF4FB"/>
+  <path d="M110 240C120 170 320 120 470 170C520 186 540 210 540 240C540 260 530 280 500 290C440 308 180 310 140 292C120 284 108 264 110 240Z" fill="#D7E6FB"/>
+  <path d="M180 210C200 180 340 180 420 208" stroke="#7BA2D9" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="260" cy="200" r="8" fill="#7BA2D9"/>
+  <circle cx="300" cy="196" r="8" fill="#7BA2D9"/>
+  <circle cx="340" cy="196" r="8" fill="#7BA2D9"/>
+  <text x="50%" y="80%" text-anchor="middle" font-family="Inter, sans-serif" font-size="24" fill="#4C6FA9">Sneaker orbital</text>
+</svg>
+

@@ -1,0 +1,60 @@
+{
+  "version": "2.0.0",
+  "options": {
+    "shell": {
+      "executable": "pwsh",
+      "args": [
+        "-NoProfile",
+        "-Command"
+      ]
+    }
+  },
+  "tasks": [
+    {
+      "label": "Setup: install dependencies",
+      "type": "shell",
+      "command": "pnpm install",
+      "problemMatcher": []
+    },
+    {
+      "label": "Frontend: lint (next lint)",
+      "type": "shell",
+      "command": "pnpm --dir frontend lint",
+      "problemMatcher": []
+    },
+    {
+      "label": "Frontend: type-check (tsc --noEmit)",
+      "type": "shell",
+      "command": "pnpm --dir frontend type-check",
+      "problemMatcher": []
+    },
+    {
+      "label": "Frontend: tests (vitest)",
+      "type": "shell",
+      "command": "pnpm --dir frontend test",
+      "problemMatcher": []
+    },
+    {
+      "label": "Frontend: format (prettier --check)",
+      "type": "shell",
+      "command": "pnpm --dir frontend format",
+      "problemMatcher": []
+    },
+    {
+      "label": "Frontend: build (static export)",
+      "type": "shell",
+      "command": "pnpm --dir frontend build",
+      "problemMatcher": []
+    },
+    {
+      "label": "Verify (lint + type + test + build)",
+      "dependsOn": [
+        "Frontend: lint (next lint)",
+        "Frontend: type-check (tsc --noEmit)",
+        "Frontend: tests (vitest)",
+        "Frontend: build (static export)"
+      ],
+      "dependsOrder": "sequence"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+User-Agent: *
+Allow: /
+Disallow: /api
+Disallow: /admin
+
+Host: https://demo-meridian.example.com
+Sitemap: https://demo-meridian.example.com/sitemap.xml

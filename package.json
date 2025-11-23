@@ -1,0 +1,19 @@
+{
+  "name": "@app/root",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Workspace root for the static Next.js demo storefront.",
+  "scripts": {
+    "dev": "pnpm --dir frontend dev",
+    "lint": "pnpm --dir frontend lint",
+    "type-check": "pnpm --dir frontend type-check",
+    "test": "pnpm --dir frontend test",
+    "build": "pnpm --dir frontend build",
+    "format": "pnpm --dir frontend format",
+    "format:fix": "pnpm --dir frontend format:fix"
+  },
+  "engines": {
+    "node": ">=20.10.0",
+    "pnpm": ">=9.0.0"
+  }
+}
