@@ -26,12 +26,12 @@ const navItems: NavItem[] = [
 const quickCategoryKeys = ["footwear", "tops", "bottoms", "accessories"] as const;
 type QuickCategoryKey = (typeof quickCategoryKeys)[number];
 
-const quickCategoryLinks: Record<QuickCategoryKey, string> = {
+const quickCategoryLinks = {
   footwear: "/categorias",
   tops: "/catalogo",
   bottoms: "/catalogo",
   accessories: "/catalogo",
-};
+} satisfies Record<QuickCategoryKey, Route>;
 
 export function SiteHeader() {
   const pathname = usePathname();

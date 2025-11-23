@@ -204,7 +204,7 @@ const messagesDictionary: Record<Locale, MessageCatalog> = {
     cart: {
       title: "Shopping cart",
       emptyTitle: "Your cart is empty",
-      emptybody: "",
+      emptyBody: "",
       continue: "Explore products",
       total: "Total",
       subtotal: "Subtotal",
@@ -318,6 +318,7 @@ const messagesDictionary: Record<Locale, MessageCatalog> = {
     },
     catalog: {
       empty: "No hay productos que coincidan con estos filtros.",
+      emptyCategory: "Aún no hay artículos para {{category}}.",
       loadMore: "Ver más",
     },
     product: {
@@ -334,7 +335,7 @@ const messagesDictionary: Record<Locale, MessageCatalog> = {
     cart: {
       title: "Carrito de compra",
       emptyTitle: "Tu carrito está vací­o",
-      emptybody: "",
+      emptyBody: "",
       continue: "Explorar productos",
       total: "Total",
       subtotal: "Subtotal",
